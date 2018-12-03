@@ -3,7 +3,8 @@
 ####  u protekloj nedelje uradjeno:
    * Iscrtana 3d mreza
    * Iscrtane figure tetrisa
-   * Izbor figure nasumican   
+   * Izbor figure nasumican
+![sl1](https://github.com/MATF-RG18/RG91-3d-tetris/blob/45dd7a559364ef79dc0d2af4803256d3ee04d799/screenshots/3.png)
 ***
 ####  plan za narednu nedelju:
   * Animacija figura:
