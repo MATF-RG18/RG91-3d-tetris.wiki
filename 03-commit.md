@@ -13,6 +13,9 @@
 	     funkciju za obradu dogadjaja
 
   3. Popravka nasumicnog izbora figure, koja je pravila problem prilikom uvodjenja animacije 
+![sl02](https://github.com/MATF-RG18/RG91-3d-tetris/blob/master/screenshots/Screenshot%20from%202018-11-30%2018-04-26.png)
+
+![sl2](https://github.com/MATF-RG18/RG91-3d-tetris/blob/master/screenshots/Screenshot%20from%202018-11-30%2018-07-00.png)
 ***
 ###  plan za narednu nedelju:
 1. Ogranicavanje kretanja (pri pomeranju nagore, nadole, ulevo i udesno) na mrezu
