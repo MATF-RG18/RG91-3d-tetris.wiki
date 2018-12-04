@@ -11,5 +11,6 @@
 ***
 ### plan za narednu nedelju:
  * dorada za ogranicenja da vaze i pri rotacijama
- * uvodjenje naredne figure nakon spustanja prethodne
+ * umanjen prikaz naredne figure dok se trenutna nalazi na ekranu
+ * uvodjenje naredne figure nakon spustanja trenutne
  * ukljuciti osvetljenje i teksture
