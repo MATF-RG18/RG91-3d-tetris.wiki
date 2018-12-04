@@ -7,6 +7,7 @@
         * crtamo okvire kvadratica pomocu: `glPolygonMode(GL_FRONT_AND_BACK, GL_LINE);`
         * strip po strip pomocu: `GL_QUAD_STRIP`
  
+![01_nedelja](https://github.com/MATF-RG18/RG91-3d-tetris/blob/master/screenshots/01_nedelja.png)
 ***
 ####  plan za narednu nedelju:
    * Uvodimo trecu dimenziju
